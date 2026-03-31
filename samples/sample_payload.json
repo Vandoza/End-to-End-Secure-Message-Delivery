@@ -1,0 +1,13 @@
+{
+  "source_ip": "192.168.18.200",
+  "destination_ip": "192.168.18.253",
+  "ciphertext": "mjy/dOXZ9UDiTDWgppIhzWVSXZ5YpKvOe0Nigdr3nwJcH6lsLdWBGHVLZU+upF1P",
+  "encrypted_key": "Gfs2PRX2p/O4nRjs4BvgCiqnT8PEK2bxfcA4kvN68YdcI2i2Vc4LQXKL0VX0oppTpykK366+6UjOkQHthhVOqXeV7wvVV9Ge//lf4ik/sKeklAmlzYfp/PWaHol4MKU2r6Xm0uxoto1r7H4Gldk1KTRYEV4MDYYbv9FrP4b/yewxZnWtdsJEWsaYOSbg98L0v8bZK98laOkb6wpqH5xpb2XPnfAEfuBxmt30+2k6Qttot6GCY3wJivrSUBmA007StoWjApwvliD51ovlgA3GYFnX/D6p8xiP1ZQbzpPJSFCPM3B7KnyCFIl04S+Kawi1ah0WY1x0ZRLiNrpDfIErVg==",
+  "iv": "eRfSy6K5G2b1EndqZCIaWw==",
+  "hash": "ElRHkOUCGgAwvShi0oUbN/0PzImlbyv1GqmjebmfZHc=",
+  "signature": "e9jnK7ihrfRoY0GPm0C+ouC1AHMG4O1nZPrYZ02FdIbs8IkTJv7wetH6YLK4PhmSGI5mMBRMSTg7SyEOZ5AFwuQQy7iHxZRCadn6j0nypI8uAC9kpaKm3I5quLUNcF8/udFbd0ujXukBWl7fR5mxnvDYis1fByWqGs4jUXEvI4b8cofg9W4EJThQF5MFvQ0zQrHEt/+tOBif0MNMneoC+a67eCrVpXpBp3jbuNZD/zquNPqSj44WXWTwb2PBwSgDPBqE2u2qnqgMVyccD6ky1oUydIqv18ttdprOeOmsVxTtnDUD9IbW5NwFN8EVAsdsm6MqO50kNcMyrCKaLd3r0A==",
+  "hash_algorithm": "SHA-256",
+  "symmetric_algorithm": "AES-256-CBC",
+  "asymmetric_algorithm": "RSA-OAEP",
+  "signature_algorithm": "RSA-PSS"
+}
